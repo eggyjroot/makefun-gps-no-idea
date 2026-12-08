@@ -8,7 +8,7 @@ Entry for the make.fun bounty `u-crisp-walrus-32-the-gps-has-no-idea-where-you-a
 
 One original GPS line, judged head-to-head:
 
-> At the roundabout, take the third exit — helpfully marked by the tractor now blocking it. Its driver trusted me too.
+> In 1 kilometre, turn right. The sign disagrees. Signs are local. I am global.
 
 ## Run it
 
